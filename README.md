@@ -64,6 +64,7 @@ Go to EC2 Instances. Select your instance → Instance State → Terminate.
 
 ## EC2(Elastic Cloud Compute)
 <img width="1917" height="842" alt="Screenshot 2026-10-31 104418" src="https://github.com/user-attachments/assets/9da5d84e-27ba-4097-94bf-04ae4ab5ffea" />
+<img width="1917" height="907" alt="Screenshot 2026-10-31 105907" src="https://github.com/user-attachments/assets/f1e29dea-60ed-4f22-88a8-1cb4d1f0a98d" />
 
 ## Result:
 Thus, a Simple Storage Service (S3) and EC2 (Elastic Compute Cloud) - instance has been successfully created and launched in AWS
